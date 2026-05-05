@@ -1,0 +1,9 @@
+node_modules
+dist
+client/dist
+mongodb-data
+.playwright-cli
+.env
+.DS_Store
+npm-debug.log*
+coverage
